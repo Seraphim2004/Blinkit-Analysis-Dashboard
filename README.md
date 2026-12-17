@@ -170,8 +170,8 @@ The main value of the dashboard is not just displaying totals; it is allowing us
 
 ## Files
 
-- `BlinkIT Grocery Data.xlsx` – source dataset.
-- `Blinkit_Analysis_Dashboard.pbix` – Power BI report file.
+- [Blinkit Grocery Data.xlsx](/Data/BlinkIT%20Grocery%20Data.xlsx)    – source dataset.
+- [Blinkit_Analysis_Dashboard.pbix](/Blinkit_Analysis_Dashboard.pbix) – Power BI report file.
 
 ## How to Explore
 
